@@ -44,7 +44,6 @@ Un videojuego de plataformas que combina la el motor grafico de *Phaser* con Rea
 ---
 
 ### 📫 Conectemos
-<p align="left">
-<a href="https://www.linkedin.com/in/agustin-gauto-1a6659335/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Agustin Gauto" height="30" width="40" /></a>
-<a href="mailto:agustin_gauto@outlook.com"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/envelope-g-mail.svg" alt="agustin_gauto@outlook.com" height="30" width="40" /></a>
-</p>
+
+[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agustin-gauto-1a6659335/) 
+[![Outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:agustin_gauto@outlook.com)
